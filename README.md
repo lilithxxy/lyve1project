@@ -79,7 +79,7 @@ data files.**
    QC/clustering (01–05), integration benchmark (06), cell-count figure (07), SCENIC regulon
    figures (08), temporal GSEA (09), Slingshot/Monocle3 pseudotime (10, 11),
    then the `momac/` analysis chain and figure notebooks.
-5. `atlas/` — atlas integration chain (`atlas/atlas/`, `atlas/sn/`), annotation, scoring,
+5. `atlas/` — atlas integration chain (`atlas/integration/`, `atlas/sn/`), annotation, scoring,
    and R plotting scripts.
 6. `single-cell/donor-variability/` — Seurat merge/QC/annotation of the four-donor PBMC pool
    and the CellTypist QC notebook.

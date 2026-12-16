@@ -23,7 +23,7 @@ rows; columns `Clusters, ID, Description, p.adjust, RichFactor`; the 12 GO
 descriptions match `custom_order` in `GO_heatmap.R`). It is the only CSV in
 this repository.
 
-## `atlas/` — heart single-cell chain (run order)
+## `integration/` — heart single-cell chain (run order)
 
 1. `readh5.ipynb` — 10x `.h5` → per-sample `.h5ad` (`/home/yanjun3/atlas/heart_sc`).
 2. `integration_preannotation_heartsc.ipynb` — per-sample QC loop → concat →
@@ -55,17 +55,17 @@ this repository.
 9. `Decoupler.ipynb` — decoupleR TF activity on the day-4 in-vitro data
    (MDIX vs mean).
 10. `annotation_sc.ipynb`, `annotation_sn.ipynb`, `scoring_and_annotation.ipynb`
-    (top-level copies; the `atlas/` copies are the server-side originals of the
+    (top-level copies; the `integration/` copies are the server-side originals of the
     same stages — `scoring_and_annotation` is byte-identical, the annotation
     pairs differ by run date).
 
 ## `sn/` — heart single-nucleus chain (run order)
 
-1. `readh5.ipynb` — sn 10x → h5ad (differs from the atlas/ copy: different
+1. `readh5.ipynb` — sn 10x → h5ad (differs from the `integration/` copy: different
    input directory and sample handling).
 2. `integration_preannotation_myeloid.ipynb` — merges the per-group myeloid
    objects (`group*_myeloid.h5ad`) → `heart_myeloid_merged.h5ad` → scVI.
-   (Differs substantially from the atlas/ sc-myeloid notebook.)
+   (Differs substantially from the `integration/` sc-myeloid notebook.)
 3. `integration_preannotation_v2.ipynb` → `v3.ipynb` → `v4.ipynb` — iterative
    macrophage refinement; v3 applies a mito filter (see cutoffs below) and
    cell-cycle scoring; v4 removes two clusters and writes the final
@@ -73,8 +73,8 @@ this repository.
 
 **Duplicates:** the `sn/` copies of `celltypist_benchmark.ipynb`,
 `integration_preannotation_group2/3/4.ipynb`, `celltypist.ipynb` and
-`annotation_sn.ipynb` were byte-identical to their `atlas/` counterparts
-(sha256-verified) and are stored once, under `atlas/`. The two
+`annotation_sn.ipynb` were byte-identical to their `integration/` counterparts
+(sha256-verified) and are stored once, under `integration/`. The two
 `after_integration*` notebooks were exploratory work on an intestine reference
 dataset — see `exploratory/`.
 
@@ -82,10 +82,10 @@ dataset — see `exploratory/`.
 
 | Stage | Filter | File |
 |---|---|---|
-| Heart per-sample loop (sc and sn groups) | `sc.pp.filter_cells(adata, min_genes=300)`; `sc.pp.filter_genes(adata, min_cells=10)` | `atlas/integration_preannotation_heartsc.ipynb` (cell 4), group2/3/4 |
-| Heart sc, second pass | `n_genes_by_counts` 500–10,000; `total_counts` 800–5,000; `pct_counts_mt < 5` | `atlas/integration_preannotation_heartsc.ipynb` (cell 17) |
+| Heart per-sample loop (sc and sn groups) | `sc.pp.filter_cells(adata, min_genes=300)`; `sc.pp.filter_genes(adata, min_cells=10)` | `integration/integration_preannotation_heartsc.ipynb` (cell 4), group2/3/4 |
+| Heart sc, second pass | `n_genes_by_counts` 500–10,000; `total_counts` 800–5,000; `pct_counts_mt < 5` | `integration/integration_preannotation_heartsc.ipynb` (cell 17) |
 | Heart sn pass | `pct_counts_mt < 2` | `sn/integration_preannotation_v3.ipynb` (cell 6) |
-| Adipose benchmark loop | min_genes 300; `pct_counts_mt < 20`; min_cells 10; `sc.pp.scrublet` | `atlas/celltypist_benchmark.ipynb` (cell 4) |
+| Adipose benchmark loop | min_genes 300; `pct_counts_mt < 20`; min_cells 10; `sc.pp.scrublet` | `integration/celltypist_benchmark.ipynb` (cell 4) |
 
 No ambient-RNA removal (SoupX/CellBender/DecontX) and no doublet detection
 were run on the heart data; `sc.pp.scrublet` runs only in the adipose
