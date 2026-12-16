@@ -1,10 +1,8 @@
-# 05-chapter6-donor-variability — thesis Chapter 6.2.3, Supplementary S7.x
+# single-cell/donor-variability — thesis Chapter 6.2.3, Supplementary S7.x
 
 Donor-to-donor variability in LYVE-1⁺ differentiation capacity. PBMCs from four
-donors were hashtag-labelled and pooled (hash IDs `240106-Donor1-PBMC-L1-15`,
-`240120-Donor1-PBMC-L1-64`, `240229-Donor1-PBMC-L1`, `240309-Donor2-PBMC-L1` →
-`donor_15`, `donor_64`, `donor_6`, `donor_90`) and grouped by their LYVE-1⁺
-yield (`efficacy` / `l1_capacity`): **low** = donor_15, donor_6; **high** =
+donors were hashtag-labelled and pooled, and grouped by their LYVE-1⁺ yield
+(`efficacy` / `l1_capacity`): **low** = donor_15, donor_6; **high** =
 donor_64, donor_90. The analysis is a Seurat (R) workflow with a CellTypist
 (Python) QC/annotation notebook.
 
@@ -37,5 +35,10 @@ section is an empty heading; the rest duplicates the pseudobulk/edgeR steps in
 ## Inputs (not in repo)
 
 Per-donor Seurat objects produced by the HTODemux step
-(`03-chapter4-scrna-timecourse/00_demultiplex_htodemux_full.R`), with obs
+(`../timecourse/00_demultiplex_htodemux_full.R`), with obs
 `hash.ID`, `HTO_classification`, `nCount_RNA`, `nFeature_RNA`.
+
+The scripts expect the hashtag ids (`hash.ID`) to be already relabelled to
+`donor_15`, `donor_64`, `donor_6`, `donor_90` — the labels used throughout this
+repository — and use them as `donor_name` unchanged (only the Day-0 MoMac sample
+in `monos_.R` gets the short label `day0M`).

@@ -73,7 +73,7 @@ for (i in obj.list) {
   saveRDS(i, file = file_name)
 }
 
-seu.obj <- readRDS('240316-Donor2-MoMac-Day2-MDI.rds')
+seu.obj <- readRDS('donor_tc-MoMac-Day2-MDI.rds')
 day4mdi[["percent.mt"]] <- PercentageFeatureSet(day4mdi, pattern = "^MT-")
 VlnPlot(day4mdi, features = c("nFeature_RNA", "nCount_RNA", "percent.mt"), ncol = 3)
 plot1 <- FeatureScatter(seu.obj, feature1 = "nCount_RNA", feature2 = "percent.mt")
@@ -152,7 +152,7 @@ VlnPlot(merged, features = c('LYVE1', 'F13A1', 'FOLR2', 'MRC1', 'C1QA'), group.b
 p1 + p2
 merged <- JoinLayers(merged)
 rmerged
-markers <- FindMarkers(merged, ident.1 = '240316-Donor2-MoMac-Day5-MDI', ident.2 = '240316-Donor2-MoMac-Day5-MDIX', group.by = 'hash.ID')
+markers <- FindMarkers(merged, ident.1 = 'donor_tc-MoMac-Day5-MDI', ident.2 = 'donor_tc-MoMac-Day5-MDIX', group.by = 'hash.ID')
 DimPlot(merged, reduction = 'umap', group.by = 'hash.ID')
 p1 <- DimPlot(merged, reduction = 'umap', group.by = 'seurat_clusters', label = T)
 p2 <- DimPlot(merged, group.by = 'timepoint')

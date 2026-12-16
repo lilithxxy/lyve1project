@@ -61,13 +61,9 @@ FeaturePlot(integrated, features = c(
   'CD14', 'FCGR3A', 'S100A8', 'LYZ'
 ))
 
-donor_map <- c(
-  "240106-Donor1-PBMC-L1-15" = "donor_15",
-  "240120-Donor1-PBMC-L1-64" = "donor_64",
-  "240229-Donor1-PBMC-L1"    = "donor_6",
-  "240309-Donor2-PBMC-L1"    = "donor_90"
-)
-integrated$donor_name <- unname(donor_map[integrated$hash.ID])
+# The hashtag ids arrive already relabelled (donor_15, donor_64, donor_6,
+# donor_90; see the README), so the hashtag id is the donor name.
+integrated$donor_name <- as.character(integrated$hash.ID)
 # Map donor_name to efficacy
 efficacy_map <- c(
   "donor_15" = "low",

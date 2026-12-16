@@ -1,7 +1,10 @@
-# 02-chapter3-bulk-rnaseq — thesis Chapter 3
+# bulk-rnaseq — thesis Chapter 3
 
 Bulk RNA-seq of FACS-sorted/polarised macrophage populations
 (classical monocytes; in-vitro LYVE-1⁺, LYVE-1⁻ and M1-like).
+
+This part also holds `qpcr/` (thesis Chapter 2, Figure 2.5.1) and `upstream/`
+(the bulk preprocessing script); each has its own `README.md`.
 
 ## Scripts (run order)
 

@@ -43,8 +43,8 @@ dependencies:
       - pyucell
       - pyscenic                  # CLI (grn/ctx/aucell) invoked from momac/pyscenic.ipynb
       # exploratory notebooks only (not part of the thesis):
-      - celloracle                # 03-chapter4-scrna-timecourse/exploratory/celloracle_pax8_exploratory.ipynb
+      - celloracle                # single-cell/timecourse/exploratory/celloracle_pax8_exploratory.ipynb
       # Not installed by default:
       #   squidpy — unused (no code in this repository).
-      #   liana — used by 04-chapter5-heart-atlas/exploratory/heart_sn_liana.ipynb
+      #   liana — used by atlas/exploratory/heart_sn_liana.ipynb
       #     (exploratory, not part of the thesis); install separately if needed.

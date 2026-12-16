@@ -13,7 +13,7 @@ Treat the exact minor version as uncertain (logs and notebooks record mixed envi
 Seurat version used for demultiplexing
 --------------------------------------
 Recovered read-only on 2026-10-21 from a per-hashtag Seurat object written by
-the demultiplexing script (bioinfo/sc_R/unfiltered/240316-Donor2-MoMac-Day1-MDI.rds,
+the demultiplexing script (bioinfo/sc_R/unfiltered/donor_tc-MoMac-Day1-MDI.rds,
 2024-06-18): stored obj@version = SeuratObject 5.0.2. SeuratObject 5.0.2
 accompanies Seurat 5.1.0, the version stated in Methods 7.1; consistent with
 the thesis. Caveat: obj@version reflects the last Seurat version to touch the
@@ -24,7 +24,7 @@ Packages named in the thesis
   DESeq2, Seurat, clusterProfiler, ComplexHeatmap, EnhancedVolcano,
   MuSiC, BayesPrism
   (BayesPrism: no corresponding code exists in this repository. MuSiC: used in
-   02-chapter3-bulk-rnaseq/04_music_deconvolution.R.)
+   bulk-rnaseq/04_music_deconvolution.R.)
 
 Packages actually loaded by the code in this repository
 --------------------------------------------------------
