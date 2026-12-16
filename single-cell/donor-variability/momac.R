@@ -32,13 +32,9 @@ integrated <- RunUMAP(integrated, dims = 1:30)
 integrated <- FindNeighbors(integrated, dims = 1:30)
 integrated <- FindClusters(integrated, resolution = 0.5)
 
-donor_map <- c(
-     "donor_15" = "donor_15",
-      "donor_64" = "donor_64",
-      "donor_6"    = "donor_6",
-      "donor_90"    = "donor_90"
-  )
-integrated$donor_name <- unname(donor_map[integrated$hash.ID])
+# The hashtag ids arrive already relabelled (donor_15, donor_64, donor_6,
+# donor_90; see the README), so the hashtag id is the donor name.
+integrated$donor_name <- as.character(integrated$hash.ID)
 # Map donor_name to efficacy
 efficacy_map <- c(
   "donor_15" = "low",

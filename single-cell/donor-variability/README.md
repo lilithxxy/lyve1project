@@ -37,3 +37,8 @@ section is an empty heading; the rest duplicates the pseudobulk/edgeR steps in
 Per-donor Seurat objects produced by the HTODemux step
 (`../timecourse/00_demultiplex_htodemux_full.R`), with obs
 `hash.ID`, `HTO_classification`, `nCount_RNA`, `nFeature_RNA`.
+
+The scripts expect the hashtag ids (`hash.ID`) to be already relabelled to
+`donor_15`, `donor_64`, `donor_6`, `donor_90` — the labels used throughout this
+repository — and use them as `donor_name` unchanged (only the Day-0 MoMac sample
+in `monos_.R` gets the short label `day0M`).

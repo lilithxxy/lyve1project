@@ -54,14 +54,11 @@ integrated <- RunUMAP(integrated, dims = 1:30, verbose = FALSE)
 integrated <- FindNeighbors(integrated, dims = 1:30, verbose = FALSE)
 integrated <- FindClusters(integrated, resolution = 0.4, verbose = FALSE)
 
-donor_map <- c(
-  "donor_15" = "donor_15",
-  "donor_64" = "donor_64",
-  "donor_6"    = "donor_6",
-  "donor_90"    = "donor_90",
-  "donor_tc-MoMac-Day-0-M" = 'day0M'
-)
-integrated$donor_name <- unname(donor_map[integrated$hash.ID])
+# The PBMC hashtag ids arrive already relabelled (donor_15, donor_64, donor_6,
+# donor_90; see the README), so the hashtag id is the donor name; only the
+# Day-0 MoMac sample gets the short label day0M.
+integrated$donor_name <- ifelse(integrated$hash.ID == "donor_tc-MoMac-Day-0-M",
+                                'day0M', as.character(integrated$hash.ID))
 # Map donor_name to efficacy
 efficacy_map <- c(
   "donor_15" = "low",
