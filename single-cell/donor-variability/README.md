@@ -1,10 +1,8 @@
 # single-cell/donor-variability — thesis Chapter 6.2.3, Supplementary S7.x
 
 Donor-to-donor variability in LYVE-1⁺ differentiation capacity. PBMCs from four
-donors were hashtag-labelled and pooled (hash IDs `240106-Donor1-PBMC-L1-15`,
-`240120-Donor1-PBMC-L1-64`, `240229-Donor1-PBMC-L1`, `240309-Donor2-PBMC-L1` →
-`donor_15`, `donor_64`, `donor_6`, `donor_90`) and grouped by their LYVE-1⁺
-yield (`efficacy` / `l1_capacity`): **low** = donor_15, donor_6; **high** =
+donors were hashtag-labelled and pooled, and grouped by their LYVE-1⁺ yield
+(`efficacy` / `l1_capacity`): **low** = donor_15, donor_6; **high** =
 donor_64, donor_90. The analysis is a Seurat (R) workflow with a CellTypist
 (Python) QC/annotation notebook.
 

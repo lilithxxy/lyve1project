@@ -33,10 +33,10 @@ integrated <- FindNeighbors(integrated, dims = 1:30)
 integrated <- FindClusters(integrated, resolution = 0.5)
 
 donor_map <- c(
-     "240106-Donor1-PBMC-L1-15" = "donor_15",
-      "240120-Donor1-PBMC-L1-64" = "donor_64",
-      "240229-Donor1-PBMC-L1"    = "donor_6",
-      "240309-Donor2-PBMC-L1"    = "donor_90"
+     "donor_15" = "donor_15",
+      "donor_64" = "donor_64",
+      "donor_6"    = "donor_6",
+      "donor_90"    = "donor_90"
   )
 integrated$donor_name <- unname(donor_map[integrated$hash.ID])
 # Map donor_name to efficacy

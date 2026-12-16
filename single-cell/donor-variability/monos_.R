@@ -55,10 +55,10 @@ integrated <- FindNeighbors(integrated, dims = 1:30, verbose = FALSE)
 integrated <- FindClusters(integrated, resolution = 0.4, verbose = FALSE)
 
 donor_map <- c(
-  "240106-Donor1-PBMC-L1-15" = "donor_15",
-  "240120-Donor1-PBMC-L1-64" = "donor_64",
-  "240229-Donor1-PBMC-L1"    = "donor_6",
-  "240309-Donor2-PBMC-L1"    = "donor_90",
+  "donor_15" = "donor_15",
+  "donor_64" = "donor_64",
+  "donor_6"    = "donor_6",
+  "donor_90"    = "donor_90",
   "240316-Donor2-MoMac-Day-0-M" = 'day0M'
 )
 integrated$donor_name <- unname(donor_map[integrated$hash.ID])

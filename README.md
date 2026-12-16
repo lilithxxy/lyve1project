@@ -46,13 +46,19 @@ R side: packages are listed (without invented versions) in
 `env/sessionInfo.txt`; install with `BiocManager::install(...)` /
 `install.packages(...)`. renv was never used for this project.
 
+## Paths
+
+The scripts carry the absolute paths of the machines they ran on
+(`/home/yanjun2`, `/home/yanjun3`, `/Users/yanjun`, `/home/yc`) and must be
+edited before they are re-run. They are left as written on purpose: they are
+the record of what was run.
+
 ## Data availability
 
 **Raw and intermediate data are NOT part of this repository.** All scripts
-read inputs from absolute paths on the machines where they were run; these
-paths must be adapted before the scripts are re-run. The Chapter 5 heart atlas
-is built on public data from the DISCO database. A public data deposit of the
-remaining data is planned:
+read inputs from such absolute paths (see [Paths](#paths)). The Chapter 5 heart
+atlas is built on public data from the DISCO database. A public data deposit
+of the remaining data is planned:
 
 > Data DOI (Zenodo): **[to be added]**
 
@@ -73,8 +79,8 @@ data files.**
    QC/clustering (01–05), integration benchmark (06), cell-count figure (07), SCENIC regulon
    figures (08), temporal GSEA (09), Slingshot/Monocle3 pseudotime (10, 11),
    then the `momac/` analysis chain and figure notebooks.
-5. `atlas/` — atlas integration chain (`atlas/`, `sn/`), annotation, scoring, and R plotting
-   scripts.
+5. `atlas/` — atlas integration chain (`atlas/atlas/`, `atlas/sn/`), annotation, scoring,
+   and R plotting scripts.
 6. `single-cell/donor-variability/` — Seurat merge/QC/annotation of the four-donor PBMC pool
    and the CellTypist QC notebook.
 
