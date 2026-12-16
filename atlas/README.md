@@ -1,4 +1,4 @@
-# 04-chapter5-heart-atlas — thesis Chapter 5
+# atlas — thesis Chapter 5
 
 Human heart single-cell (sc) + single-nucleus (sn) macrophage atlas built from
 public DISCO/HCA downloads, with scVI integration, myeloid→macrophage lineage
@@ -13,10 +13,10 @@ subsetting and annotation (clusters Mac0–Mac6).
 | `chapter5_sc.ipynb` | sc atlas figure factory: sample pies, UMAPs, dotplots, composition plots, adult-vs-feotus stats, HMOX1/heme panel | `qc3_scvi.h5ad`, `heart_sc_clean_.csv` | figures in `Chapter5_Figures/` paths |
 | `scoring_and_annotation.ipynb` | UCell signature scoring (17 sc / 15 sn modules) + decoupleR TF ranking for both atlases | `qc3_scvi.h5ad`, `sn_final.h5ad` | `*_UCell` obs columns, TF matrixplots |
 | `GO_heatmap.R` | curated GO dotplot + heatmap across Mac clusters | **`sc_go_curated.csv`** (configuration, see below) | `heart_go_dotplot.png` |
-| `GSEA_loop.R` | clusterProfiler GO/GSEA/KEGG loop over per-cluster DE (twin of `03-chapter4.../09_temporal_gsea.R`) | `sc_deg.csv` | `sc_deg/`, `sc_go/`, `sc_gsea/` CSVs/RDS, gseaplot2 figures |
+| `GSEA_loop.R` | clusterProfiler GO/GSEA/KEGG loop over per-cluster DE (twin of `../single-cell/timecourse/09_temporal_gsea.R`) | `sc_deg.csv` | `sc_deg/`, `sc_go/`, `sc_gsea/` CSVs/RDS, gseaplot2 figures |
 | `barplot_geneontology.R` | detox-term barplot (Mac4) + fibrosis barplot + wound-healing GSEA plot (Mac2) | `sc_go/heart_sc4_go.csv`, `sc_go/heart_sc2_go.csv`, `sc_gsea/heart_sc2_gsea.csv` | PNG figures |
 | `sc_mac2.R` | standalone cleaned Mac2 fibrosis/wound-healing figures | same as above | PNG figures |
-| `scenic_heart.ipynb` | markdown-narrated twin of `03-chapter4.../08_scenic_regulons.ipynb` (SCENIC MAF figures). **Provenance note:** despite living under `Chapter5_Figures/` at source, it analyses the Chapter-4 in-vitro timecourse (thesis Figs 4.5.1–4.5.3), not the heart atlas; kept here to preserve the source location. | `inte_scenic.loom`, `inte_palantir.h5ad` | 3 SCENIC MAF figures (PDF) |
+| `scenic_heart.ipynb` | markdown-narrated twin of `../single-cell/timecourse/08_scenic_regulons.ipynb` (SCENIC MAF figures). **Provenance note:** despite living under `Chapter5_Figures/` at source, it analyses the Chapter-4 in-vitro timecourse (thesis Figs 4.5.1–4.5.3), not the heart atlas; kept here to preserve the source location. | `inte_scenic.loom`, `inte_palantir.h5ad` | 3 SCENIC MAF figures (PDF) |
 
 **`sc_go_curated.csv` is hand-written configuration, not generated data** (72
 rows; columns `Clusters, ID, Description, p.adjust, RichFactor`; the 12 GO
@@ -98,7 +98,8 @@ benchmark loop and its score columns are never filtered on.
 - `heart_sc_clean.csv` / `heart_sn.csv` — per-sample metadata joined on
   `sample_id`; columns incl. `project_id`, `tissue`, `anatomical_site`,
   `Disease`, `age_group`, `age`, `gender`, `race`, `rna_source`, `study`.
-- `sc_deg.csv` — per-cluster DE chunks (5 columns per cluster, see Chapter-4 README).
+- `sc_deg.csv` — per-cluster DE chunks (5 columns per cluster, see the Chapter-4
+  README, `../single-cell/timecourse/README.md`).
 
 ## `exploratory/`
 

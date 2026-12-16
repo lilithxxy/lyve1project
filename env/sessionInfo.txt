@@ -24,7 +24,7 @@ Packages named in the thesis
   DESeq2, Seurat, clusterProfiler, ComplexHeatmap, EnhancedVolcano,
   MuSiC, BayesPrism
   (BayesPrism: no corresponding code exists in this repository. MuSiC: used in
-   02-chapter3-bulk-rnaseq/04_music_deconvolution.R.)
+   bulk-rnaseq/04_music_deconvolution.R.)
 
 Packages actually loaded by the code in this repository
 --------------------------------------------------------

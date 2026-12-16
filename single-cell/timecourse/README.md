@@ -1,4 +1,4 @@
-# 03-chapter4-scrna-timecourse — thesis Chapter 4
+# single-cell/timecourse — thesis Chapter 4
 
 Time-resolved scRNA-seq of human monocyte-derived macrophages differentiated
 with MDI vs MDIX, Days 1–5 (one donor, hashtag-pooled per timepoint;
@@ -94,7 +94,7 @@ their original names.
 ## Missing from this chapter
 
 Figure 4.4.13 (MoMacVerse reverse projection) is implemented in
-`../02-chapter3-bulk-rnaseq/03_momacverse_projection.R`; the forward
+`../../bulk-rnaseq/03_momacverse_projection.R`; the forward
 projection (4.4.12) is the `AddModuleScore(l1pos/l1neg)` block in
 `00_demultiplex_htodemux_full.R`. Slingshot and Monocle3 (Fig 4.4.20) are
 `10_`/`11_` above. CellOracle is **not reported in the thesis**; the only

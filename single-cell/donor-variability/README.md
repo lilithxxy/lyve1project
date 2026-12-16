@@ -1,4 +1,4 @@
-# 05-chapter6-donor-variability — thesis Chapter 6.2.3, Supplementary S7.x
+# single-cell/donor-variability — thesis Chapter 6.2.3, Supplementary S7.x
 
 Donor-to-donor variability in LYVE-1⁺ differentiation capacity. PBMCs from four
 donors were hashtag-labelled and pooled (hash IDs `240106-Donor1-PBMC-L1-15`,
@@ -37,5 +37,5 @@ section is an empty heading; the rest duplicates the pseudobulk/edgeR steps in
 ## Inputs (not in repo)
 
 Per-donor Seurat objects produced by the HTODemux step
-(`03-chapter4-scrna-timecourse/00_demultiplex_htodemux_full.R`), with obs
+(`../timecourse/00_demultiplex_htodemux_full.R`), with obs
 `hash.ID`, `HTO_classification`, `nCount_RNA`, `nFeature_RNA`.

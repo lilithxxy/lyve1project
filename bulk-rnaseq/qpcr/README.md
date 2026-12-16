@@ -1,4 +1,8 @@
-# 01-chapter2-flow-qpcr — thesis Chapter 2
+# bulk-rnaseq/qpcr — thesis Chapter 2
+
+This is thesis Chapter 2 — the qRT-PCR validation that accompanies the bulk
+work — and sits under `bulk-rnaseq/` for that reason; the bulk RNA-seq
+analysis itself is described in `../README.md`.
 
 ## Scripts
 

@@ -16,7 +16,7 @@ genes.tsv*
 *.bw
 *.csv
 *.tsv
-# Hand-written configuration exception (see 04-chapter5-heart-atlas/README.md)
+# Hand-written configuration exception (see atlas/README.md)
 !sc_go_curated.csv
 
 # --- Figures: this repository is code only ---
