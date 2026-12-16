@@ -4,6 +4,11 @@ Time-resolved scRNA-seq of human monocyte-derived macrophages differentiated
 with MDI vs MDIX, Days 1–5 (one donor, hashtag-pooled per timepoint;
 Figure 4.4.1). Clusters `leiden_res_0_8` correspond to thesis Mac1–Mac7.
 
+Hashtag ids of this experiment are de-identified with the prefix `donor_tc`
+(`tc` = timecourse; a different donor from the four-donor PBMC pool in
+`../donor-variability/`), replacing the date-bearing prefix they carried at
+source.
+
 ## Main scripts (run order)
 
 | # | Script | What it does | Inputs | Outputs |

@@ -32,10 +32,10 @@ mapping held outside this repository before depositing the originals):
 
 ```
 id,name,read,pattern,sequence,feature_type
-240316_Donor2_Mo_Day_1,240316_Donor2_Mo_Day_1,R2,5PNNNNNNNNNN(BC),GTCAACTCTTTAGCG,Antibody Capture
-240316_Donor2_MoMac_Day_0_M,240316_Donor2_MoMac_Day_0_M,R2,5PNNNNNNNNNN(BC),TGATGGCCTATTGGG,Antibody Capture
-240316_Donor2_MoMac_Day1_MDI,240316_Donor2_MoMac_Day1_MDI,R2,5PNNNNNNNNNN(BC),GTCAACTCTTTAGCG,Antibody Capture
-240316_Donor2_MoMac_Day1_MDIX,240316_Donor2_MoMac_Day1_MDIX,R2,5PNNNNNNNNNN(BC),TGATGGCCTATTGGG,Antibody Capture
+donor_tc_Mo_Day_1,donor_tc_Mo_Day_1,R2,5PNNNNNNNNNN(BC),GTCAACTCTTTAGCG,Antibody Capture
+donor_tc_MoMac_Day_0_M,donor_tc_MoMac_Day_0_M,R2,5PNNNNNNNNNN(BC),TGATGGCCTATTGGG,Antibody Capture
+donor_tc_MoMac_Day1_MDI,donor_tc_MoMac_Day1_MDI,R2,5PNNNNNNNNNN(BC),GTCAACTCTTTAGCG,Antibody Capture
+donor_tc_MoMac_Day1_MDIX,donor_tc_MoMac_Day1_MDIX,R2,5PNNNNNNNNNN(BC),TGATGGCCTATTGGG,Antibody Capture
 donor_90_PBMC_L1,donor_90_PBMC_L1,R2,5PNNNNNNNNNN(BC),GTCAACTCTTTAGCG,Antibody Capture
 donor_6_PBMC_L1,donor_6_PBMC_L1,R2,5PNNNNNNNNNN(BC),TGATGGCCTATTGGG,Antibody Capture
 ```

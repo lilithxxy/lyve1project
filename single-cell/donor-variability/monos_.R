@@ -59,7 +59,7 @@ donor_map <- c(
   "donor_64" = "donor_64",
   "donor_6"    = "donor_6",
   "donor_90"    = "donor_90",
-  "240316-Donor2-MoMac-Day-0-M" = 'day0M'
+  "donor_tc-MoMac-Day-0-M" = 'day0M'
 )
 integrated$donor_name <- unname(donor_map[integrated$hash.ID])
 # Map donor_name to efficacy
