@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="478" viewBox="0 0 1060 478" role="img" aria-labelledby="title desc">
+<title id="title">Human macrophage differentiation and tissue comparison</title>
+<desc id="desc">Parallel experiments start with blood monocytes. Daily single-cell profiling from day one to five compares MDI and MDIX. Day five qPCR and day seven bulk sequencing are separate readouts. Signatures from the culture studies are compared with human heart single-cell and single-nucleus references.</desc>
+<rect width="1060" height="478" rx="18" fill="#f4f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#16324a">
+<text x="30" y="39" font-size="15" fill="#006e66" font-weight="700" text-anchor="start" letter-spacing="2">CULTURE STUDIES</text>
+<text x="30" y="76" font-size="29" fill="#173a51" font-weight="700" text-anchor="start" >From blood monocytes to macrophages</text>
+<text x="30" y="108" font-size="19" fill="#465f72" font-weight="400" text-anchor="start" >Parallel experiments with different endpoints</text>
+<text x="435" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 0</text>
+<path d="M435 157L435 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="517" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 1</text>
+<path d="M517 157L517 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="599" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 2</text>
+<path d="M599 157L599 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="681" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 3</text>
+<path d="M681 157L681 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="763" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 4</text>
+<path d="M763 157L763 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="845" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 5</text>
+<path d="M845 157L845 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="927" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 6</text>
+<path d="M927 157L927 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<text x="1009" y="146" font-size="16" fill="#465f72" font-weight="600" text-anchor="middle" >Day 7</text>
+<path d="M1009 157L1009 332" fill="none" stroke="#d9e2e9" stroke-width="1"/>
+<path d="M30 158L1030 158" fill="none" stroke="#cfdae1" stroke-width="1"/>
+<text x="30" y="191" font-size="20" fill="#173a51" font-weight="700" text-anchor="start" >Single-cell RNA-seq</text>
+<text x="30" y="213" font-size="16" fill="#465f72" font-weight="400" text-anchor="start" >MDI and MDIX</text>
+<text x="30" y="255" font-size="20" fill="#173a51" font-weight="700" text-anchor="start" >Marker expression</text>
+<text x="30" y="277" font-size="16" fill="#465f72" font-weight="400" text-anchor="start" >RT-qPCR</text>
+<text x="30" y="314" font-size="20" fill="#173a51" font-weight="700" text-anchor="start" >Bulk RNA-seq</text>
+<text x="30" y="336" font-size="16" fill="#465f72" font-weight="400" text-anchor="start" >Three macrophage conditions</text>
+<path d="M517 194L845 194" fill="none" stroke="#006e66" stroke-width="3"/>
+<circle cx="517" cy="194" r="9" fill="#006e66"/>
+<circle cx="517" cy="194" r="3" fill="#ffffff"/>
+<circle cx="599" cy="194" r="9" fill="#006e66"/>
+<circle cx="599" cy="194" r="3" fill="#ffffff"/>
+<circle cx="681" cy="194" r="9" fill="#006e66"/>
+<circle cx="681" cy="194" r="3" fill="#ffffff"/>
+<circle cx="763" cy="194" r="9" fill="#006e66"/>
+<circle cx="763" cy="194" r="3" fill="#ffffff"/>
+<circle cx="845" cy="194" r="9" fill="#006e66"/>
+<circle cx="845" cy="194" r="3" fill="#ffffff"/>
+<circle cx="435" cy="257" r="9" fill="#62469a"/>
+<circle cx="845" cy="257" r="9" fill="#62469a"/>
+<text x="456" y="263" font-size="16" fill="#62469a" font-weight="600" text-anchor="start" >Baseline</text>
+<text x="824" y="263" font-size="16" fill="#62469a" font-weight="600" text-anchor="end" >MDI and MDIX</text>
+<circle cx="1009" cy="316" r="9" fill="#173a51"/>
+<text x="985" y="322" font-size="18" fill="#173a51" font-weight="600" text-anchor="end" >LYVE-1+  /  LYVE-1−  /  M1-like</text>
+<rect x="19" y="353" width="1022" height="108" rx="12" fill="#15364c"/>
+<text x="41" y="386" font-size="15" fill="#90e3d2" font-weight="700" text-anchor="start" letter-spacing="1.8">TISSUE REFERENCES</text>
+<text x="41" y="419" font-size="21" fill="white" font-weight="700" text-anchor="start" >Umbilical cord</text>
+<text x="41" y="444" font-size="16" fill="#e2ecf5" font-weight="400" text-anchor="start" >Sorted LYVE-1+ macrophages</text>
+<path d="M365 375L365 442" fill="none" stroke="#4f6d80" stroke-width="1"/>
+<text x="396" y="388" font-size="15" fill="#90e3d2" font-weight="700" text-anchor="start" letter-spacing="1.8">HUMAN HEART</text>
+<text x="396" y="419" font-size="21" fill="white" font-weight="700" text-anchor="start" >Single cells and nuclei</text>
+<text x="396" y="444" font-size="16" fill="#e2ecf5" font-weight="400" text-anchor="start" >Analysed in parallel</text>
+<path d="M688 375L688 442" fill="none" stroke="#4f6d80" stroke-width="1"/>
+<text x="718" y="388" font-size="15" fill="#90e3d2" font-weight="700" text-anchor="start" letter-spacing="1.8">COMPARISON</text>
+<text x="718" y="419" font-size="21" fill="white" font-weight="700" text-anchor="start" >Which state is closest?</text>
+<text x="718" y="444" font-size="16" fill="#e2ecf5" font-weight="400" text-anchor="start" >Score signatures in both directions</text>
+</g></svg>
